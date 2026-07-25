@@ -1,0 +1,10 @@
+# Arquivos compilados
+**/build/
+**/dist/
+*.class
+
+# Configurações locais do NetBeans
+**/nbproject/private/
+
+# Logs
+*.log
